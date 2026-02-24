@@ -1,6 +1,6 @@
 const api = {
     endpoint: "https://api.openweathermap.org/data/2.5/",
-    key: apiConfig.key
+    key: "0f99098ba14e55793ad9c3fac3073111"
 };
 
 const input = document.querySelector("#input");
